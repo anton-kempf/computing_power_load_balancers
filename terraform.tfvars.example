@@ -1,0 +1,7 @@
+cloud_id            = "b1gxxxxxxxxxxxxxxx"
+folder_id           = "b1gxxxxxxxxxxxxxxx"
+bucket_name         = "student-name-20260713"
+ssh_public_key_path = "~/.ssh/id_ed25519.pub"
+
+# Optional if YC CLI or environment authentication is not configured:
+# yc_token = "<temporary-IAM-token>"
